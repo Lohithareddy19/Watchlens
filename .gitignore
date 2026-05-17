@@ -1,0 +1,10 @@
+# Get your free API key from https://www.themoviedb.org/settings/api
+# 1. Sign up at https://www.themoviedb.org/
+# 2. Go to Settings > API > Create > Developer
+# 3. Copy your API Read Access Token (Bearer token)
+# 4. Paste it below and rename this file to .env
+
+REACT_APP_TMDB_TOKEN=eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI4ZmI0OWUyNWFmMjExOWU1YjRlY2UzNGRhMzYwNTAwMyIsIm5iZiI6MTc3Nzk3Mjk0NS43NTIsInN1YiI6IjY5ZjliNmQxMDQ2NWY4Mjk4OWRhYWNhNyIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.J8pOGgM4GpjCWIGA2RznFaKgUFDEnbnf33fIaLcGwsE
+
+# Example (replace with your actual token):
+# REACT_APP_TMDB_TOKEN=eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI...
